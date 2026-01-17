@@ -17,7 +17,7 @@ namespace Course.Models
             Validate(code, name);
 
             Id = Guid.NewGuid();     // Generate Id automatically
-            Code = code.Trim();      
+            Code = code.Trim();     
             Name = name.Trim();
         }
 
